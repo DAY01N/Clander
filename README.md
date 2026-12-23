@@ -26,6 +26,15 @@ We've added a powerful **Multi-AI Chatbot Aggregator** feature! This allows you 
 
 See [ai-chatbot/README.md](ai-chatbot/README.md) for detailed documentation.
 
+## Hyacinth formula-discovery workbench
+
+The `hyacinth` package provides a local, dependency-free Python workflow for testing mathematics formula candidates and reporting **Failed**, **Known**, or **Candidate** results. It does not claim that test passes prove a formula or that a formula is new. See [hyacinth/README.md](hyacinth/README.md) for usage and safety limits.
+
+```bash
+python3 -m unittest discover -s tests -v
+python3 -m hyacinth demo --kind failed
+```
+
 ## Quick Start
 
 ### Option 1: Open Directly
